@@ -1,0 +1,72 @@
+body {
+    font-family: 'Work Sans', sans-serif;
+    }
+
+    .btn-custom {
+    width: 120.35px;
+    height: 34.4px;
+    font-size: 12px;
+    font-weight: normal;
+    text-transform: uppercase;
+    font-family: 'Work Sans', sans-serif !important;
+    padding: 8px 20px;
+    background-color: #D52121;
+    border: none;
+    color: white;
+    border-radius: 3px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    }
+
+    .btn-custom-success {
+    background-color: #28a745;
+
+    }
+
+    .swal2-popup {
+    width: 641px !important;
+    height: 480px !important;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.25);
+    border-radius: 50px;
+    }
+
+    .swal2-close {
+    position: absolute;
+    top: -15px;
+    right: -15px;
+    background: white;
+    border: 2px solid #D52121;
+    border-radius: 50%;
+    color: #D52121;
+    font-size: 16px;
+    font-weight: bold;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    }
+
+    .custom-image {
+    width: 197px;
+    height: 176px;
+    margin: 60px auto 0 auto;
+    display: block;
+    }
+
+    .custom-message {
+    font-size: 36px;
+    font-weight: 500;
+    text-transform: capitalize;
+    color: #252525;
+    margin-top: 51px;
+    text-align: center;
+    letter-spacing: 2.88px;
+    }
+    
+    .shop_toolbar_btn > button.active {
+    background-color: #007bff;
+    color: white;
+    }
