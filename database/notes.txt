@@ -1,0 +1,1 @@
+rename database name as onlineshop before importing the sql file
